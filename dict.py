@@ -5,3 +5,5 @@
 keys={'navin','hitesh'}  #using zip function
 values=[34,64,87]
 dict1=dict(zip(keys,values))
+
+
