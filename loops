@@ -1,0 +1,37 @@
+
+#while loop
+
+# i=1
+# j=1                  
+# while i<=5:     
+#     print('Telusko',end='')
+#     while j<=4:
+#         print('rocks',end='')
+#         j+=1
+#     i+=1
+#     print()
+# print(i)
+
+
+#--- for loops ---
+
+# data=[2,'navin',4.5,8,'telusko','python']         
+# for value in data:
+#     print(value)
+    
+
+#--- continue --
+# for value in range(10):
+#     if value%3==0:
+#         continue
+#     print(value)
+
+
+# ---- Break --
+for value in range(10):
+    if value%2==0:
+        break
+    print(value)
+print("bye")
+
+
